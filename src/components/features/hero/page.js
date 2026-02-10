@@ -9,7 +9,7 @@ const Hero = () => {
         <h1 className="text-center text-nest-blue text-3xl md:text-5xl font-medium">
           Google Workspace
         </h1>
-        <div>
+        <div className="my-5">
           <Image
             src="/images/googleimage.png"
             alt="line"

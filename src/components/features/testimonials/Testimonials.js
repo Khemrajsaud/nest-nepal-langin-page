@@ -53,11 +53,11 @@ const Testimonials = () => {
  
         <div className="flex justify-center mt-8">
           <Image
-            src="/images/googleimage1.png"
+            src="/images/google-file.png"
             alt="Workspace tools"
-            width={300}
-            height={100}
-            className="w-full max-w-[400px] object-contain"
+            width={200}
+            height={200}
+            className=" object-contain"
           />
         </div>
       </div>

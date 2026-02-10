@@ -14,7 +14,7 @@ export const pricingData = {
       title: "Storage",
       items: [
         {
-          icon: "/images/google drive.png",
+          icon: "/images/Google drive.png",
           text: "30GB Pooled Storage per user",
         },
       ],
@@ -83,7 +83,7 @@ export const pricingData = {
           text: "Vault for eDiscovery",
         },
         {
-          icon: "/images/google drive.png",
+          icon: "/images/Google drive.png",
           text: "Backup options for Drive and Gmail",
         },
       ],

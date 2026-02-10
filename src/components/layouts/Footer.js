@@ -18,7 +18,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-start gap-12 md:gap-0">
           <div className="flex justify-start">
             <Image
-              src="/images/footerlogo.png"
+              src="/images/nest-nepal.png"
               alt="Nest Nepal Logo"
               width={180}
               height={50}

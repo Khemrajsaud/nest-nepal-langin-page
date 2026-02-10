@@ -16,7 +16,7 @@ const Navbar = () => {
               src="/images/logo.png" 
               alt='logo' 
               width={150} 
-              height={40} 
+              height={80} 
               className="object-contain w-[120px] md:w-[150px]"
             />
           </div>
@@ -36,7 +36,7 @@ const Navbar = () => {
             src="/images/time.png" 
             alt='timer' 
             width={180} 
-            height={80} 
+            height={100} 
             className="object-contain"
           />
         </div>
