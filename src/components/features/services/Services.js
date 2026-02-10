@@ -9,7 +9,7 @@ const Services = () => {
     desc: (
       <>"Secure collaboration <span className="text-blue-400 font-bold">tools for enterprise</span>, with premium AI and enterprise-grade security built in for all the ways work is changing."
       </>),
-      img: "/images/Container.png",
+      img: "/images/picture.png",
     },
     {
       title: "For small business",

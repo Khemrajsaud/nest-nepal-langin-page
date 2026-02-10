@@ -39,7 +39,7 @@ const Brands = () => {
             <div className="absolute inset-0 flex items-center justify-center">
                <div className="relative w-full h-full p-4 md:p-10">
                   <Image 
-                    src="/images/container.png" 
+                    src="/images/Container.png" 
                     alt="Storage hub" 
                     fill 
                     className="object-contain"
