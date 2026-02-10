@@ -33,7 +33,7 @@ const Tools = () => {
     { src: '/images/sites.png'},
     { src: '/images/forms.png'},
     { src: '/images/tasks.png'},
-    { src: '/images/notebooKLM.png'},
+    { src: '/images/nodebook.png'},
     { src: '/images/appsheet.png' },
   ];
 
